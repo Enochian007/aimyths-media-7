@@ -30,7 +30,7 @@ a{color:#5ee0a0}
 .foot{color:#5c5c6d;font-size:12px;margin-top:28px}
 </style></head><body><div class="wrap">
 <h1>@AIMythsExplained — workflow</h1>
-<div class="sub">Live view of the Shorts queue, render daemon, Buffer rollout and the weekly long-form. Snapshot, rebuilt every 10 minutes. Updated Sun 06 Dec 2026, 12:12:20 AEST.</div>
+<div class="sub">Live view of the Shorts queue, render daemon, Buffer rollout and the weekly long-form. Snapshot, rebuilt every 10 minutes. Updated Sun 06 Dec 2026, 13:05:35 AEST.</div>
 <div class="cards"><div class="card"><div class="k">Live with AIO version</div><div class="v">61 / 99</div><div class="s">62% of the queue</div></div><div class="card"><div class="k">Waiting to host</div><div class="v">12</div><div class="s">QA passed, media swap pending</div></div><div class="card"><div class="k">Rendering now</div><div class="v">face-recognition-errors</div><div class="s">daemon —, 0 children</div></div><div class="card"><div class="k">QA failed</div><div class="v">1</div><div class="s">needs a re-render</div></div><div class="card"><div class="k">Still to build</div><div class="v">22</div><div class="s">behind the current render</div></div></div>
 <div class="bar"><i style="width:62%"></i></div>
 <h2>Queue — next up</h2>
@@ -43,19 +43,19 @@ review ai-watermarks-synthid /workspace/shorts/octo-queue-upgrade/work/ai-waterm
 [2026-12-06T11:07:28+10:00] (#19) END ai-watermarks-synthid -&gt; qa-pass
 [2026-12-06T11:07:28+10:00] (#20, 23 more ready) START face-recognition-errors
 prepared face-recognition-errors /workspace/shorts/octo-queue-upgrade/work/face-recognition-errors</pre>
-<h2>Buffer rollout</h2><pre>[2026-12-06T11:00:44+10:00] daemon healthy pid=253351 children=5 work_age_s=6
-[2026-12-06T11:00:44+10:00] daemon-only: done
-[2026-12-06T11:15:43+10:00] start dry=False max=all daemon_only=True pid=619111
-[2026-12-06T11:15:44+10:00] daemon healthy pid=253351 children=1 work_age_s=24
+<h2>Buffer rollout</h2><pre>[2026-12-06T11:15:44+10:00] daemon healthy pid=253351 children=1 work_age_s=24
 [2026-12-06T11:15:44+10:00] daemon-only: done
 [2026-12-06T11:30:44+10:00] start dry=False max=all daemon_only=True pid=628915
 [2026-12-06T11:30:44+10:00] daemon healthy pid=253351 children=5 work_age_s=15
-[2026-12-06T11:30:44+10:00] daemon-only: done</pre>
-<h2>Weekly 9–11 min episode — gate: gated (Shorts first)</h2><pre>[2026-12-06T10:16:25+10:00] start status_only=True start_render=False pid=580689
-[2026-12-06T10:16:25+10:00] episode 2026-W47 ai-sounds-sure status=script-ready dir=/workspace/longform/aio-weekly/episodes/2026-W47-ai-sounds-sure
-[2026-12-06T10:16:25+10:00] shorts gate BUSY: shorts daemon pid=253351 has 5 encode/VO children; rendering ai-reasoning-not-faithful; 24 engine2-beats Shorts still pending
-[2026-12-06T11:01:11+10:00] start status_only=True start_render=False pid=609128
-[2026-12-06T11:01:11+10:00] episode 2026-W47 ai-sounds-sure status=script-ready dir=/workspace/longform/aio-weekly/episodes/2026-W47-ai-sounds-sure
-[2026-12-06T11:01:11+10:00] shorts gate BUSY: shorts daemon pid=253351 has 5 encode/VO children; rendering ai-watermarks-synthid; 23 engine2-beats Shorts still pending</pre>
+[2026-12-06T11:30:44+10:00] daemon-only: done
+[2026-12-06T12:15:19+10:00] start dry=False max=all daemon_only=True pid=638559
+[2026-12-06T12:15:20+10:00] daemon healthy pid=253351 children=5 work_age_s=1
+[2026-12-06T12:15:20+10:00] daemon-only: done</pre>
+<h2>Weekly 9–11 min episode — gate: gated (Shorts first)</h2><pre>[2026-12-06T11:01:11+10:00] episode 2026-W47 ai-sounds-sure status=script-ready dir=/workspace/longform/aio-weekly/episodes/2026-W47-ai-sounds-sure
+[2026-12-06T11:01:11+10:00] shorts gate BUSY: shorts daemon pid=253351 has 5 encode/VO children; rendering ai-watermarks-synthid; 23 engine2-beats Shorts still pending
+[2026-12-06T12:15:19+10:00] start status_only=False start_render=False pid=638560
+[2026-12-06T12:15:19+10:00] episode 2026-W47 ai-sounds-sure status=script-ready dir=/workspace/longform/aio-weekly/episodes/2026-W47-ai-sounds-sure
+[2026-12-06T12:15:19+10:00] shorts gate BUSY: shorts daemon pid=253351 has 5 encode/VO children; rendering face-recognition-errors; 22 engine2-beats Shorts still pending
+[2026-12-06T12:15:19+10:00] tick: gated, Shorts still have priority; not rendering</pre>
 <div class="foot">Read-only snapshot. Source: octo-queue-upgrade/manifest.json, render-daemon.log, hermes-rollout.log, aio-weekly logs.</div>
 </div></body></html>
