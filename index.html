@@ -30,7 +30,7 @@ a{color:#5ee0a0}
 .foot{color:#5c5c6d;font-size:12px;margin-top:28px}
 </style></head><body><div class="wrap">
 <h1>@AIMythsExplained — workflow</h1>
-<div class="sub">Live view of the Shorts queue, render daemon, Buffer rollout and the weekly long-form. Snapshot, rebuilt every 10 minutes. Updated Sun 06 Dec 2026, 09:50:39 AEST.</div>
+<div class="sub">Live view of the Shorts queue, render daemon, Buffer rollout and the weekly long-form. Snapshot, rebuilt every 10 minutes. Updated Sun 06 Dec 2026, 10:00:18 AEST.</div>
 <div class="cards"><div class="card"><div class="k">Live with AIO version</div><div class="v">56 / 99</div><div class="s">57% of the queue</div></div><div class="card"><div class="k">Waiting to host</div><div class="v">0</div><div class="s">QA passed, media swap pending</div></div><div class="card"><div class="k">Rendering now</div><div class="v">chatgpt-training-on-chats</div><div class="s">daemon —, 0 children</div></div><div class="card"><div class="k">QA failed</div><div class="v">1</div><div class="s">needs a re-render</div></div><div class="card"><div class="k">Still to build</div><div class="v">26</div><div class="s">behind the current render</div></div></div>
 <div class="bar"><i style="width:57%"></i></div>
 <h2>Queue — next up</h2>
@@ -43,14 +43,14 @@ turing-test-myth QA PASS {&#x27;vo_s&#x27;: 226, &#x27;render_s&#x27;: 1575, &#x
 [2026-12-06T09:17:48+10:00] (#15) END turing-test-myth -&gt; error
 [2026-12-06T09:17:48+10:00] (#16, 26 more ready) START chatgpt-training-on-chats
 prepared chatgpt-training-on-chats /workspace/shorts/octo-queue-upgrade/work/chatgpt-training-on-chats</pre>
-<h2>Buffer rollout</h2><pre>[2026-12-06T08:45:23+10:00] daemon healthy pid=253351 children=2 work_age_s=19
-[2026-12-06T08:45:23+10:00] daemon-only: done
+<h2>Buffer rollout</h2><pre>[2026-12-06T08:45:23+10:00] daemon-only: done
 [2026-12-06T09:00:23+10:00] start dry=False max=all daemon_only=True pid=539149
 [2026-12-06T09:00:23+10:00] daemon healthy pid=253351 children=5 work_age_s=3
 [2026-12-06T09:00:23+10:00] daemon-only: done
 [2026-12-06T09:15:44+10:00] start dry=False max=all daemon_only=True pid=549566
 [2026-12-06T09:15:44+10:00] daemon healthy pid=253351 children=2 work_age_s=10
-[2026-12-06T09:15:44+10:00] daemon-only: done</pre>
+[2026-12-06T09:15:44+10:00] daemon-only: done
+[2026-12-06T10:00:18+10:00] start dry=False max=all daemon_only=True pid=566518</pre>
 <h2>Weekly 9–11 min episode — gate: gated (Shorts first)</h2><pre>[2026-12-06T02:17:35+10:00] shorts gate BUSY: shorts daemon pid=253351 has 2 encode/VO children; rendering how-ai-sees-images; 30 engine2-beats Shorts still pending
 [2026-12-06T02:17:35+10:00] tick: gated, Shorts still have priority; not rendering
 [2026-12-06T08:15:39+10:00] start status_only=False start_render=False pid=511302
