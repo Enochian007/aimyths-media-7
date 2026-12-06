@@ -30,8 +30,8 @@ a{color:#5ee0a0}
 .foot{color:#5c5c6d;font-size:12px;margin-top:28px}
 </style></head><body><div class="wrap">
 <h1>@AIMythsExplained — workflow</h1>
-<div class="sub">Live view of the Shorts queue, render daemon, Buffer rollout and the weekly long-form. Snapshot, rebuilt every 10 minutes. Updated Sun 06 Dec 2026, 10:10:18 AEST.</div>
-<div class="cards"><div class="card"><div class="k">Live with AIO version</div><div class="v">56 / 99</div><div class="s">57% of the queue</div></div><div class="card"><div class="k">Waiting to host</div><div class="v">14</div><div class="s">QA passed, media swap pending</div></div><div class="card"><div class="k">Rendering now</div><div class="v">ai-reasoning-not-faithful</div><div class="s">daemon —, 0 children</div></div><div class="card"><div class="k">QA failed</div><div class="v">1</div><div class="s">needs a re-render</div></div><div class="card"><div class="k">Still to build</div><div class="v">25</div><div class="s">behind the current render</div></div></div>
+<div class="sub">Live view of the Shorts queue, render daemon, Buffer rollout and the weekly long-form. Snapshot, rebuilt every 10 minutes. Updated Sun 06 Dec 2026, 10:20:18 AEST.</div>
+<div class="cards"><div class="card"><div class="k">Live with AIO version</div><div class="v">56 / 99</div><div class="s">57% of the queue</div></div><div class="card"><div class="k">Waiting to host</div><div class="v">14</div><div class="s">QA passed, media swap pending</div></div><div class="card"><div class="k">Rendering now</div><div class="v">ai-reasoning-not-faithful</div><div class="s">daemon —, 0 children</div></div><div class="card"><div class="k">QA failed</div><div class="v">1</div><div class="s">needs a re-render</div></div><div class="card"><div class="k">Still to build</div><div class="v">24</div><div class="s">behind the current render</div></div></div>
 <div class="bar"><i style="width:57%"></i></div>
 <h2>Queue — next up</h2>
 <table><thead><tr><th>#</th><th>Short</th><th>Due (Brisbane)</th><th>Status</th></tr></thead><tbody><tr><td>56</td><td>ai-reasoning-not-faithful</td><td>2026-12-19 19:00</td><td><span class="chip" style="background:#7a1f3d">rendering</span></td></tr><tr><td>41</td><td>is-ai-art-stealing</td><td>2026-12-12 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>42</td><td>ai-reads-error-messages</td><td>2026-12-12 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>43</td><td>recommendation-algorithms-profile</td><td>2026-12-13 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>44</td><td>spotting-deepfakes</td><td>2026-12-13 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>45</td><td>why-ai-answers-vary</td><td>2026-12-14 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>46</td><td>bigger-ai-not-always-better</td><td>2026-12-14 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>47</td><td>voice-clone-scam-safe-word</td><td>2026-12-15 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>48</td><td>rag-explained</td><td>2026-12-15 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>49</td><td>how-ai-sees-images</td><td>2026-12-16 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>50</td><td>ai-summaries-miss-details</td><td>2026-12-16 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>51</td><td>fine-tuning-vs-prompting</td><td>2026-12-17 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>52</td><td>ai-hallucinations</td><td>2026-12-17 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>54</td><td>turing-test-myth</td><td>2026-12-18 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>55</td><td>chatgpt-training-on-chats</td><td>2026-12-19 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>93</td><td>ai-prompt-injection</td><td>2026-01-16 12:00</td><td><span class="chip" style="background:#8a2b2b">qa fail</span></td></tr></tbody></table>
@@ -43,19 +43,19 @@ review chatgpt-training-on-chats /workspace/shorts/octo-queue-upgrade/work/chatg
 [2026-12-06T10:02:12+10:00] (#16) END chatgpt-training-on-chats -&gt; qa-pass
 [2026-12-06T10:02:12+10:00] (#17, 25 more ready) START ai-reasoning-not-faithful
 prepared ai-reasoning-not-faithful /workspace/shorts/octo-queue-upgrade/work/ai-reasoning-not-faithful</pre>
-<h2>Buffer rollout</h2><pre>[2026-12-06T09:00:23+10:00] daemon healthy pid=253351 children=5 work_age_s=3
-[2026-12-06T09:00:23+10:00] daemon-only: done
-[2026-12-06T09:15:44+10:00] start dry=False max=all daemon_only=True pid=549566
-[2026-12-06T09:15:44+10:00] daemon healthy pid=253351 children=2 work_age_s=10
-[2026-12-06T09:15:44+10:00] daemon-only: done
-[2026-12-06T10:00:18+10:00] start dry=False max=all daemon_only=True pid=566518
-[2026-12-06T10:00:18+10:00] daemon healthy pid=253351 children=2 work_age_s=1
-[2026-12-06T10:00:18+10:00] daemon-only: done</pre>
-<h2>Weekly 9–11 min episode — gate: gated (Shorts first)</h2><pre>[2026-12-06T02:17:35+10:00] shorts gate BUSY: shorts daemon pid=253351 has 2 encode/VO children; rendering how-ai-sees-images; 30 engine2-beats Shorts still pending
-[2026-12-06T02:17:35+10:00] tick: gated, Shorts still have priority; not rendering
-[2026-12-06T08:15:39+10:00] start status_only=False start_render=False pid=511302
-[2026-12-06T08:15:39+10:00] episode 2026-W47 ai-sounds-sure status=script-ready dir=/workspace/longform/aio-weekly/episodes/2026-W47-ai-sounds-sure
-[2026-12-06T08:15:39+10:00] shorts gate BUSY: shorts daemon pid=253351 has 5 encode/VO children; rendering ai-hallucinations; 27 engine2-beats Shorts still pending
-[2026-12-06T08:15:39+10:00] tick: gated, Shorts still have priority; not rendering</pre>
+<h2>Buffer rollout</h2><pre>[2026-12-06T10:19:07+10:00] ai-summaries-miss-details tiktok 6aee8e8a229bf05daf22ed9e: dueAt=2026-12-16T10:00:00.000Z status=scheduled current=[&#x27;https://enochian007.github.io/aimyths-media2/ai-summaries-miss-details-final-v3.mp4&#x27;]
+[2026-12-06T10:19:07+10:00] DRY ai-summaries-miss-details: would edit_post assets only -&gt; https://enochian007.github.io/aimyths-media-7/ai-summaries-miss-details-aio-v2.mp4
+[2026-12-06T10:19:07+10:00] turing-test-myth: host -&gt; aimyths-media-7 file=turing-test-myth-aio-v2.mp4 size=83005556 used=103903839 cap=950000000 url=https://enochian007.github.io/aimyths-media-7/turing-test-myth-aio-v2.mp4
+[2026-12-06T10:19:07+10:00] turing-test-myth youtube 6aef838e004e4879a778a2b8: dueAt=2026-12-18T09:00:00.000Z status=scheduled current=[&#x27;https://enochian007.github.io/aimyths-media2/turing-test-myth-final-v3.mp4&#x27;]
+[2026-12-06T10:19:07+10:00] DRY turing-test-myth: would edit_post assets only -&gt; https://enochian007.github.io/aimyths-media-7/turing-test-myth-aio-v2.mp4
+[2026-12-06T10:19:07+10:00] turing-test-myth tiktok 6aef8391229bf05daf6f7d50: dueAt=2026-12-18T10:00:00.000Z status=scheduled current=[&#x27;https://enochian007.github.io/aimyths-media2/turing-test-myth-final-v3.mp4&#x27;]
+[2026-12-06T10:19:07+10:00] DRY turing-test-myth: would edit_post assets only -&gt; https://enochian007.github.io/aimyths-media-7/turing-test-myth-aio-v2.mp4
+[2026-12-06T10:19:07+10:00] done processed=5</pre>
+<h2>Weekly 9–11 min episode — gate: gated (Shorts first)</h2><pre>[2026-12-06T10:15:18+10:00] episode 2026-W47 ai-sounds-sure status=script-ready dir=/workspace/longform/aio-weekly/episodes/2026-W47-ai-sounds-sure
+[2026-12-06T10:15:18+10:00] shorts gate BUSY: shorts daemon pid=253351 has 5 encode/VO children; rendering ai-reasoning-not-faithful; 24 engine2-beats Shorts still pending
+[2026-12-06T10:15:18+10:00] tick: gated, Shorts still have priority; not rendering
+[2026-12-06T10:16:25+10:00] start status_only=True start_render=False pid=580689
+[2026-12-06T10:16:25+10:00] episode 2026-W47 ai-sounds-sure status=script-ready dir=/workspace/longform/aio-weekly/episodes/2026-W47-ai-sounds-sure
+[2026-12-06T10:16:25+10:00] shorts gate BUSY: shorts daemon pid=253351 has 5 encode/VO children; rendering ai-reasoning-not-faithful; 24 engine2-beats Shorts still pending</pre>
 <div class="foot">Read-only snapshot. Source: octo-queue-upgrade/manifest.json, render-daemon.log, hermes-rollout.log, aio-weekly logs.</div>
 </div></body></html>
