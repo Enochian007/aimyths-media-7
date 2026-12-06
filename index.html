@@ -30,7 +30,7 @@ a{color:#5ee0a0}
 .foot{color:#5c5c6d;font-size:12px;margin-top:28px}
 </style></head><body><div class="wrap">
 <h1>@AIMythsExplained — workflow</h1>
-<div class="sub">Live view of the Shorts queue, render daemon, Buffer rollout and the weekly long-form. Snapshot, rebuilt every 10 minutes. Updated Sun 06 Dec 2026, 13:20:35 AEST.</div>
+<div class="sub">Live view of the Shorts queue, render daemon, Buffer rollout and the weekly long-form. Snapshot, rebuilt every 10 minutes. Updated Sun 06 Dec 2026, 13:30:42 AEST.</div>
 <div class="cards"><div class="card"><div class="k">Live with AIO version</div><div class="v">61 / 99</div><div class="s">62% of the queue</div></div><div class="card"><div class="k">Waiting to host</div><div class="v">13</div><div class="s">QA passed, media swap pending</div></div><div class="card"><div class="k">Rendering now</div><div class="v">ai-guardrails-jailbreaks</div><div class="s">daemon —, 0 children</div></div><div class="card"><div class="k">QA failed</div><div class="v">1</div><div class="s">needs a re-render</div></div><div class="card"><div class="k">Still to build</div><div class="v">21</div><div class="s">behind the current render</div></div></div>
 <div class="bar"><i style="width:62%"></i></div>
 <h2>Queue — next up</h2>
@@ -43,14 +43,14 @@ review face-recognition-errors /workspace/shorts/octo-queue-upgrade/work/face-re
 [2026-12-06T13:16:32+10:00] (#20) END face-recognition-errors -&gt; qa-pass
 [2026-12-06T13:16:32+10:00] (#21, 22 more ready) START ai-guardrails-jailbreaks
 prepared ai-guardrails-jailbreaks /workspace/shorts/octo-queue-upgrade/work/ai-guardrails-jailbreaks</pre>
-<h2>Buffer rollout</h2><pre>[2026-12-06T12:15:20+10:00] daemon healthy pid=253351 children=5 work_age_s=1
-[2026-12-06T12:15:20+10:00] daemon-only: done
+<h2>Buffer rollout</h2><pre>[2026-12-06T12:15:20+10:00] daemon-only: done
 [2026-12-06T13:10:54+10:00] start dry=False max=all daemon_only=True pid=651168
 [2026-12-06T13:10:54+10:00] daemon healthy pid=253351 children=3 work_age_s=5
 [2026-12-06T13:10:54+10:00] daemon-only: done
 [2026-12-06T13:15:35+10:00] start dry=False max=all daemon_only=True pid=663133
 [2026-12-06T13:15:35+10:00] daemon healthy pid=253351 children=2 work_age_s=35
-[2026-12-06T13:15:35+10:00] daemon-only: done</pre>
+[2026-12-06T13:15:35+10:00] daemon-only: done
+[2026-12-06T13:30:42+10:00] start dry=False max=all daemon_only=True pid=682570</pre>
 <h2>Weekly 9–11 min episode — gate: gated (Shorts first)</h2><pre>[2026-12-06T11:01:11+10:00] episode 2026-W47 ai-sounds-sure status=script-ready dir=/workspace/longform/aio-weekly/episodes/2026-W47-ai-sounds-sure
 [2026-12-06T11:01:11+10:00] shorts gate BUSY: shorts daemon pid=253351 has 5 encode/VO children; rendering ai-watermarks-synthid; 23 engine2-beats Shorts still pending
 [2026-12-06T12:15:19+10:00] start status_only=False start_render=False pid=638560
