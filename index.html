@@ -30,7 +30,7 @@ a{color:#5ee0a0}
 .foot{color:#5c5c6d;font-size:12px;margin-top:28px}
 </style></head><body><div class="wrap">
 <h1>@AIMythsExplained — workflow</h1>
-<div class="sub">Live view of the Shorts queue, render daemon, Buffer rollout and the weekly long-form. Snapshot, rebuilt every 10 minutes. Updated Tue 22 Dec 2026, 08:20:22 AEST.</div>
+<div class="sub">Live view of the Shorts queue, render daemon, Buffer rollout and the weekly long-form. Snapshot, rebuilt every 10 minutes. Updated Tue 22 Dec 2026, 08:30:22 AEST.</div>
 <div class="cards"><div class="card"><div class="k">Live with AIO version</div><div class="v">14 / 71</div><div class="s">20% of the queue</div></div><div class="card"><div class="k">Waiting to host</div><div class="v">55</div><div class="s">QA passed, media swap pending</div></div><div class="card"><div class="k">Rendering now</div><div class="v">ai-translation-nuance</div><div class="s">daemon —, 0 children</div></div><div class="card"><div class="k">QA failed</div><div class="v">1</div><div class="s">needs a re-render</div></div><div class="card"><div class="k">Still to build</div><div class="v">0</div><div class="s">behind the current render</div></div></div>
 <div class="bar"><i style="width:20%"></i></div>
 <h2>Queue — next up</h2>
@@ -43,14 +43,14 @@ render-ready: another worker holds render.lock
 [2026-12-18T10:27:42+10:00] hermes-rollout: launching render-ready
 [2026-12-18T10:27:42+10:00] render-ready pid=2198041 queued=0: []
 [2026-12-18T10:27:42+10:00] render-ready finished</pre>
-<h2>Buffer rollout</h2><pre>[2026-12-22T08:18:13+10:00] start dry=False max=all daemon_only=True pid=876642
-[2026-12-22T08:18:13+10:00] daemon stale-dead pid=2198364 lock pid is not running
-[2026-12-22T08:18:13+10:00] render queue empty: not launching render-ready
-[2026-12-22T08:18:13+10:00] daemon-only: done
-[2026-12-22T08:19:22+10:00] start dry=False max=all daemon_only=True pid=878606
-[2026-12-22T08:19:22+10:00] daemon stale-dead pid=2198364 lock pid is not running
-[2026-12-22T08:19:22+10:00] render queue empty: not launching render-ready
-[2026-12-22T08:19:22+10:00] daemon-only: done</pre>
+<h2>Buffer rollout</h2><pre>[2026-12-22T08:29:22+10:00] start dry=False max=all daemon_only=True pid=886617
+[2026-12-22T08:29:22+10:00] daemon stale-dead pid=2198364 lock pid is not running
+[2026-12-22T08:29:22+10:00] render queue empty: not launching render-ready
+[2026-12-22T08:29:22+10:00] daemon-only: done
+[2026-12-22T08:30:22+10:00] start dry=False max=all daemon_only=True pid=887386
+[2026-12-22T08:30:22+10:00] daemon stale-dead pid=2198364 lock pid is not running
+[2026-12-22T08:30:22+10:00] render queue empty: not launching render-ready
+[2026-12-22T08:30:22+10:00] daemon-only: done</pre>
 <h2>Weekly 9–11 min episode — gate: gated (Shorts first)</h2><pre>[2026-12-21T15:37:57+10:00] Script, sources, QA gates, host_char=aio, 16:9 30fps and the 95 MB cap are prepared. Do not run a competing HQ Shorts render.
 [2026-12-21T15:37:57+10:00] Script, sources, QA gates, host_char=aio, 16:9 30fps and the 95 MB cap are prepared. Do not run a competing HQ Shorts render.
 [2026-12-22T06:14:38+10:00] start status_only=False start_render=False pid=825241
