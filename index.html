@@ -30,32 +30,32 @@ a{color:#5ee0a0}
 .foot{color:#5c5c6d;font-size:12px;margin-top:28px}
 </style></head><body><div class="wrap">
 <h1>@AIMythsExplained — workflow</h1>
-<div class="sub">Live view of the Shorts queue, render daemon, Buffer rollout and the weekly long-form. Snapshot, rebuilt every 10 minutes. Updated Sun 06 Dec 2026, 17:40:38 AEST.</div>
-<div class="cards"><div class="card"><div class="k">Live with AIO version</div><div class="v">63 / 99</div><div class="s">64% of the queue</div></div><div class="card"><div class="k">Waiting to host</div><div class="v">18</div><div class="s">QA passed, media swap pending</div></div><div class="card"><div class="k">Rendering now</div><div class="v">self-driving-levels</div><div class="s">daemon —, 0 children</div></div><div class="card"><div class="k">QA failed</div><div class="v">2</div><div class="s">needs a re-render</div></div><div class="card"><div class="k">Still to build</div><div class="v">14</div><div class="s">behind the current render</div></div></div>
-<div class="bar"><i style="width:64%"></i></div>
+<div class="sub">Live view of the Shorts queue, render daemon, Buffer rollout and the weekly long-form. Snapshot, rebuilt every 10 minutes. Updated Mon 21 Dec 2026, 11:00:24 AEST.</div>
+<div class="cards"><div class="card"><div class="k">Live with AIO version</div><div class="v">14 / 71</div><div class="s">20% of the queue</div></div><div class="card"><div class="k">Waiting to host</div><div class="v">55</div><div class="s">QA passed, media swap pending</div></div><div class="card"><div class="k">Rendering now</div><div class="v">ai-translation-nuance</div><div class="s">daemon —, 0 children</div></div><div class="card"><div class="k">QA failed</div><div class="v">1</div><div class="s">needs a re-render</div></div><div class="card"><div class="k">Still to build</div><div class="v">0</div><div class="s">behind the current render</div></div></div>
+<div class="bar"><i style="width:20%"></i></div>
 <h2>Queue — next up</h2>
-<table><thead><tr><th>#</th><th>Short</th><th>Due (Brisbane)</th><th>Status</th></tr></thead><tbody><tr><td>64</td><td>self-driving-levels</td><td>2026-12-23 19:00</td><td><span class="chip" style="background:#7a1f3d">rendering</span></td></tr><tr><td>86</td><td>ai-voice-cloning-detection</td><td>2026-01-04 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>42</td><td>ai-reads-error-messages</td><td>2026-12-12 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>43</td><td>recommendation-algorithms-profile</td><td>2026-12-13 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>45</td><td>why-ai-answers-vary</td><td>2026-12-14 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>46</td><td>bigger-ai-not-always-better</td><td>2026-12-14 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>48</td><td>rag-explained</td><td>2026-12-15 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>49</td><td>how-ai-sees-images</td><td>2026-12-16 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>51</td><td>fine-tuning-vs-prompting</td><td>2026-12-17 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>52</td><td>ai-hallucinations</td><td>2026-12-17 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>53</td><td>does-chatgpt-remember-you</td><td>2026-12-18 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>55</td><td>chatgpt-training-on-chats</td><td>2026-12-19 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>56</td><td>ai-reasoning-not-faithful</td><td>2026-12-19 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>57</td><td>ai-watermarks-synthid</td><td>2026-12-20 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>58</td><td>face-recognition-errors</td><td>2026-12-20 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>60</td><td>ai-vs-machine-learning</td><td>2026-12-21 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr></tbody></table>
-<h2>Render daemon</h2><pre>[2026-12-06T16:19:04+10:00] (#25) END pasting-secrets-into-ai -&gt; qa-pass
-[2026-12-06T16:19:04+10:00] (#26, 16 more ready) START ai-water-use
-prepared ai-water-use /workspace/shorts/octo-queue-upgrade/work/ai-water-use
-ai-water-use QA PASS {&#x27;vo_s&#x27;: 249, &#x27;render_s&#x27;: 3804, &#x27;qa_s&#x27;: 76, &#x27;finished&#x27;: &#x27;2026-12-06T17:27:53+10:00&#x27;, &#x27;master&#x27;: &#x27;/workspace/shorts/octo-queue-upgrade/work/ai-water-use/publish/final-short-v2.mp4&#x27;, &#x27;review&#x27;: &#x27;/workspace/shorts/octo-queue-upgrade/work/ai-water-use/publish/ai-water-use-review-720p.mp4&#x27;, &#x27;duration&#x27;: 48.47}
-review ai-water-use /workspace/shorts/octo-queue-upgrade/work/ai-water-use/publish/theme-phases-sheet.jpg
-[2026-12-06T17:27:56+10:00] (#26) END ai-water-use -&gt; qa-pass
-[2026-12-06T17:27:56+10:00] (#27, 14 more ready) START self-driving-levels
-prepared self-driving-levels /workspace/shorts/octo-queue-upgrade/work/self-driving-levels</pre>
-<h2>Buffer rollout</h2><pre>[2026-12-06T17:10:48+10:00] daemon running-unlocked pid=253351 render-ready running but lock pid missing
-[2026-12-06T17:10:48+10:00] daemon-only: done
-[2026-12-06T17:15:18+10:00] start dry=False max=all daemon_only=True pid=999616
-[2026-12-06T17:15:18+10:00] daemon running-unlocked pid=253351 render-ready running but lock pid missing
-[2026-12-06T17:15:18+10:00] daemon-only: done
-[2026-12-06T17:30:18+10:00] start dry=False max=all daemon_only=True pid=1032685
-[2026-12-06T17:30:18+10:00] daemon running-unlocked pid=253351 render-ready running but lock pid missing
-[2026-12-06T17:30:18+10:00] daemon-only: done</pre>
-<h2>Weekly 9–11 min episode — gate: gated (Shorts first)</h2><pre>[2026-12-06T14:16:11+10:00] shorts gate BUSY: shorts daemon pid=253351 has 5 encode/VO children; rendering ai-vs-machine-learning; 20 engine2-beats Shorts still pending
-[2026-12-06T14:16:11+10:00] tick: gated, Shorts still have priority; not rendering
-[2026-12-06T16:15:19+10:00] start status_only=False start_render=False pid=945751
-[2026-12-06T16:15:19+10:00] episode 2026-W47 ai-sounds-sure status=script-ready dir=/workspace/longform/aio-weekly/episodes/2026-W47-ai-sounds-sure
-[2026-12-06T16:15:19+10:00] shorts gate BUSY: shorts encode process pid=913309; rendering pasting-secrets-into-ai; 16 engine2-beats Shorts still pending
-[2026-12-06T16:15:19+10:00] tick: gated, Shorts still have priority; not rendering</pre>
+<table><thead><tr><th>#</th><th>Short</th><th>Due (Brisbane)</th><th>Status</th></tr></thead><tbody><tr><td>119</td><td>ai-benchmarks-gamed</td><td>2026-12-09 07:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>94</td><td>ai-electricity-use</td><td>2026-12-09 10:49</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>86</td><td>ai-voice-cloning-detection</td><td>2026-12-09 15:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>96</td><td>ai-jobs-tasks-not-jobs</td><td>2026-12-11 10:49</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>97</td><td>reasoning-models-explained</td><td>2026-12-12 10:49</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>98</td><td>ai-art-copyright</td><td>2026-12-13 10:49</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>99</td><td>ai-bias-training-data</td><td>2026-12-14 10:49</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>101</td><td>neural-network-not-brain</td><td>2026-12-16 10:49</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>102</td><td>embeddings-explained</td><td>2026-12-17 10:49</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>104</td><td>diffusion-image-generators</td><td>2026-12-19 10:49</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>106</td><td>ai-health-advice</td><td>2026-12-21 10:49</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>60</td><td>ai-vs-machine-learning</td><td>2026-12-21 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>107</td><td>ai-weather-forecasting</td><td>2026-12-22 10:49</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>61</td><td>attention-transformers</td><td>2026-12-22 12:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>62</td><td>system-prompt-explained</td><td>2026-12-22 19:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr><tr><td>37</td><td>ai-water-use</td><td>2026-12-23 17:00</td><td><span class="chip" style="background:#7a5c1f">ready</span></td></tr></tbody></table>
+<h2>Render daemon</h2><pre>[2026-12-18T10:19:42+10:00] render-ready finished
+
+[2026-12-18T10:23:42+10:00] hermes-rollout: launching render-ready
+render-ready: another worker holds render.lock
+
+[2026-12-18T10:27:42+10:00] hermes-rollout: launching render-ready
+[2026-12-18T10:27:42+10:00] render-ready pid=2198041 queued=0: []
+[2026-12-18T10:27:42+10:00] render-ready finished</pre>
+<h2>Buffer rollout</h2><pre>[2026-12-21T11:00:01+10:00] HTTPError 404 https://enochian007.github.io/aimyths-media-7/ai-guardrails-jailbreaks-aio-v2.mp4 (try 6/15)
+[2026-12-21T11:00:21+10:00] HTTP 200 video/mp4 https://enochian007.github.io/aimyths-media-7/ai-guardrails-jailbreaks-aio-v2.mp4 ok=True
+[2026-12-21T11:00:21+10:00] skip ai-guardrails-jailbreaks: Buffer HTTP 401: {&quot;errors&quot;:[{&quot;message&quot;:&quot;Access token is not valid&quot;,&quot;extensions&quot;:{&quot;code&quot;:&quot;UNAUTHENTICATED&quot;}}]}
+[2026-12-21T11:00:21+10:00] ai-vs-machine-learning: host -&gt; aimyths-media-7 file=ai-vs-machine-learning-aio-v2.mp4 size=76160209 used=698183175 cap=950000000 url=https://enochian007.github.io/aimyths-media-7/ai-vs-machine-learning-aio-v2.mp4
+[2026-12-21T11:00:24+10:00] start dry=False max=all daemon_only=True pid=683435
+[2026-12-21T11:00:24+10:00] daemon stale-dead pid=2198364 lock pid is not running
+[2026-12-21T11:00:24+10:00] render queue empty: not launching render-ready
+[2026-12-21T11:00:24+10:00] daemon-only: done</pre>
+<h2>Weekly 9–11 min episode — gate: clear</h2><pre>[2026-12-21T09:01:52+10:00] starting gated long-form render at nice 19, idle I/O
+[2026-12-21T09:01:52+10:00] render pid=579812 episode=ai-sounds-sure
+[2026-12-21T09:01:53+10:00] build_week.py: gate is clear, but the AIO long-form encoder is not wired to start in this revision.
+[2026-12-21T09:01:53+10:00] build_week.py: gate is clear, but the AIO long-form encoder is not wired to start in this revision.
+[2026-12-21T09:01:53+10:00] Script, sources, QA gates, host_char=aio, 16:9 30fps and the 95 MB cap are prepared. Do not run a competing HQ Shorts render.
+[2026-12-21T09:01:53+10:00] Script, sources, QA gates, host_char=aio, 16:9 30fps and the 95 MB cap are prepared. Do not run a competing HQ Shorts render.</pre>
 <div class="foot">Read-only snapshot. Source: octo-queue-upgrade/manifest.json, render-daemon.log, hermes-rollout.log, aio-weekly logs.</div>
 </div></body></html>
